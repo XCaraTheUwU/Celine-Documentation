@@ -4,9 +4,9 @@
 Official documentation for the Celine series of Minecraft mods.
 
 ## Celine ArsThreads (CAT)
-
 An armor customization utility and developer library
 for Ars Nouveau.
+https://www.curseforge.com/minecraft/mc-mods/celine-arsthreads
 
 - [Developer Guide](Celine-ArsThreads/Developer-Guide.md)
 - [Armor Configuration] (WIP)
@@ -14,7 +14,6 @@ for Ars Nouveau.
 - [Compatibility and FAQ] (WIP)
 
 ## Celine's Glyphs
-
 An Ars Nouveau expansion introducing additional
 spellcasting mechanics.
 
