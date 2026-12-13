@@ -9,9 +9,9 @@ An armor customization utility and developer library
 for Ars Nouveau.
 
 - [Developer Guide](Celine-ArsThreads/Developer-Guide.md)
-- [Armor Configuration](Celine-ArsThreads/Armor-Configuration.md)
-- [Advanced Stacking](Celine-ArsThreads/Advanced-Stacking.md)
-- [Compatibility and FAQ](Celine-ArsThreads/Compatibility-and-FAQ.md)
+- [Armor Configuration] (WIP)
+- [Advanced Stacking] (WIP)
+- [Compatibility and FAQ] (WIP)
 
 ## Celine's Glyphs
 
